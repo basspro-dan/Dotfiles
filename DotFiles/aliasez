@@ -1,0 +1,67 @@
+# NOTE: These will be listed alphabetically when issuing the 'alias' Command.
+
+# General Env
+alias ip='ip -c -h -s'
+alias ifconfig='ip a'
+alias cls='clear'
+alias ccls='cd;clear'
+alias ls='ls --color'
+alias ll='ls -l'
+alias path='echo $PATH'
+
+# Python Virtual Env 
+alias ackack='source ~/.venv/bin/activate'
+alias dack='deactivate'
+
+# Vagrant
+alias vd='vagrant destroy -f'
+alias vu='vagrant up'
+
+# Git
+# because the dafault git branch can be litterally anything. Git checkout Main and pull. 
+alias gcm='git checkout $( git symbolic-ref refs/remotes/origin/HEAD | cut -d / -f4 ) ;  gfa'
+# Set Github name, email, etc. Set tfswitch.
+alias 1='1st.sh'
+alias gss='cls ; git status'
+alias gaa='git add . -A ; gss'
+alias gfa='git fetch --all && git pull'
+alias gsh='git stash ; gss'
+alias gsp='git stash pop'
+alias gcp='gaa ; git commit --trailer "=-=-=-=-=-="; gpo'
+alias ghh='export GITHUB_TOKEN="" ; gh auth login'
+alias gpo='git push origin $GitB'
+
+# Git ~ Repo Maint.
+alias rpm='repo-maint.sh'
+alias rca='repo-clonez.sh'
+
+# Docker
+alias dps='docker ps -a'
+alias dsac='docker stop $(docker ps -a -q)'
+alias drmac='docker rm $(docker ps -a -q)'
+alias dd='docker rmi $(docker image list -q)'
+alias dnuke='dsac; drmac; dd'
+
+# Effing java.
+alias nrb='npm run build'
+
+# Kubernetes
+alias kk='kubectl' 
+
+# Terraform
+alias tf='terraform'
+
+# Ansible
+alias anping='ansible -i ~/ans-inventory.txt -m ping all | awk '\''/UNREACHABLE/ {print $1; found=1} END {if (!found) print "\033[32mAll servers accessible\033[0m"}'\'''
+
+
+# AWS
+alias awz='. ~/Authz/awscreds.sh $1'
+
+# Azure
+alias azl='az login --use-device-code'
+
+# [ System ]
+# Becuase FUCK CAPS LOCK
+alias she='~/Bin/set-hard-envs.sh'
+alias driverz='software-properties-gtk --open-tab=4'
