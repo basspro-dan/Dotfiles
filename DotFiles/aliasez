@@ -27,7 +27,7 @@ alias gaa='git add . -A ; gss'
 alias gfa='git fetch --all && git pull'
 alias gsh='git stash ; gss'
 alias gsp='git stash pop'
-alias gcp='gaa ; git commit --trailer "=-=-=-=-=-="; gpo'
+alias gcp='gaa ; git commit ; gpo'
 alias ghh='export GITHUB_TOKEN="" ; gh auth login'
 alias gpo='git push origin $GitB'
 
@@ -62,6 +62,6 @@ alias awz='. ~/Authz/awscreds.sh $1'
 alias azl='az login --use-device-code'
 
 # [ System ]
-# Becuase FUCK CAPS LOCK
+# It's 2026 and I am baffled why keyboards still have a 'Caps Lock'. 
 alias she='~/Bin/set-hard-envs.sh'
 alias driverz='software-properties-gtk --open-tab=4'
